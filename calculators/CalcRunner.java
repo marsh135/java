@@ -5,8 +5,8 @@ import java.util.Scanner;
 
 public class CalcRunner {
     Scanner scanner = new Scanner(System.in);
-    //Calc calc = new Calc();
-
+    Calc calc = new Calc();
+    Calc calc2 = new Calc();
     public void run() {
         System.out.print("Enter first number:");
         boolean cont = scanner.hasNextDouble();
@@ -100,26 +100,10 @@ public class CalcRunner {
     public static void main(String[] args) {
         CalcRunner runner = new CalcRunner();
         runner.run();
+
+        calc2.adder()
     }
 
 
 
-    public double adder(double x, double y){
-        return x+y;
-    }
-    public double subtractor(double x, double y){
-        return x-y;
-    }
-    public double mutiplier(double x, double y){
-        return x*y;
-    }
-    public double divider(double x, double y){
-        return x/y;
-    }
-    public double rooter(double x){
-        return Math.sqrt(x);
-    }
-    public double exponent(double x, double y){
-        return Math.pow(x,y);
-    }
 }
