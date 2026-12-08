@@ -101,7 +101,7 @@ public class CalcRunner {
         CalcRunner runner = new CalcRunner();
         runner.run();
 
-        calc2.adder()
+        calc2.adder();
     }
 
 
